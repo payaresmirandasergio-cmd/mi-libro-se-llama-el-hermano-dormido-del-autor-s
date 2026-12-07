@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "portada-y-navegacion",
+    "kind": "interactive",
+    "goal": "Ver la portada con el título y el autor, y navegar a las tres secciones",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Videos",
+      "Press Contacto",
+      "Press Portada"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pronto habrá videos aquí"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Hablemos"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Sergio Payares Miranda"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "¿Qué le digo a un muchacho dormido en la calle?"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Comprar en Amazon"
+      }
+    ]
+  }
+}

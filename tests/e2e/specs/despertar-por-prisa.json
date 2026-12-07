@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "despertar-por-prisa",
+    "kind": "interactive",
+    "goal": "Tocar dos objetos seguidos muy rápido despierta al hermano",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Juego section",
+      "Press Jugar",
+      "Tap the Biblia and the ofrenda immediately one after the other"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Jugar"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Objetos recogidos: 0 de 3"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "¡Lo despertaste!"
+      }
+    ]
+  }
+}

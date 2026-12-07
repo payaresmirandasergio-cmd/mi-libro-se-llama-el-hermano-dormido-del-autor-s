@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "despertar-por-ruido",
+    "kind": "interactive",
+    "goal": "Tocar fuera de los objetos despierta al hermano y el jugador pierde",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Juego section",
+      "Press Jugar",
+      "Tap the church scene away from the objects"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Jugar"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Objetos recogidos: 0 de 3"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "¡Lo despertaste!"
+      }
+    ]
+  }
+}

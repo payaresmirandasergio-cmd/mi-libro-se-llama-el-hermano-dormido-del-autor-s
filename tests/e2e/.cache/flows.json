@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "flows": {
+    "despertar-por-prisa": {
+      "flowId": "despertar-por-prisa",
+      "specDigest": "11536dd97edbe3c0adf30053ca67f03c2a6335bfc3960f6f9e177e411d4ff611",
+      "status": "recorded",
+      "recordedAt": "2026-12-07T03:43:28.090Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "7ac73ee8c4d41a48007702d63150d2ab5c3ad513b3633aa83d4ff65e786b89d5.json",
+        "1fd98a33945bf35c98ad3c5544af53c172fb934b758adf08036caf6c8912cab9.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "despertar-por-ruido",
+        "portada-y-navegacion",
+        "videos-y-contacto"
+      ],
+      "ranWith": [
+        "despertar-por-ruido",
+        "portada-y-navegacion",
+        "videos-y-contacto"
+      ],
+      "passedTree": "ae019f5e9b036b9ddb0a791986273de12190b0fe",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "despertar-por-ruido": {
+      "flowId": "despertar-por-ruido",
+      "specDigest": "727a079205b840ddc81e45951c4500e126af529fc2a9f039656f07e1ea8ca990",
+      "status": "recorded",
+      "recordedAt": "2026-12-07T03:43:28.090Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "26c2448573eb46e1de95e1bb76a54c1064f5892c75f6e9254fa7f3749e327073.json",
+        "0ffbf663ba179cf0666455de61a91eadb9b3cea6fc99a7e8df00b0c013f24346.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "portada-y-navegacion",
+        "videos-y-contacto"
+      ],
+      "ranWith": [
+        "portada-y-navegacion",
+        "videos-y-contacto"
+      ],
+      "passedTree": "ae019f5e9b036b9ddb0a791986273de12190b0fe",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "portada-y-navegacion": {
+      "flowId": "portada-y-navegacion",
+      "specDigest": "1b16593042706643f1475462e7631ae9963aa9965a2ecd062c0d69739f0af58a",
+      "status": "recorded",
+      "recordedAt": "2026-12-02T01:50:14.855Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        0,
+        1,
+        2
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "ae019f5e9b036b9ddb0a791986273de12190b0fe",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "videos-y-contacto": {
+      "flowId": "videos-y-contacto",
+      "specDigest": "d62d88d2e349f992c5c96575615bf38359c793ba2670bf04dc2becb13f5098c5",
+      "status": "recorded",
+      "recordedAt": "2026-12-02T01:50:14.865Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "7dc1f73df75c7565d43b8c23c2480dff61734920965981c0d41b8b6061b5d2c9.json"
+      ],
+      "noChangeSteps": [
+        0,
+        1
+      ],
+      "ranAfter": [
+        "portada-y-navegacion"
+      ],
+      "ranWith": [
+        "portada-y-navegacion"
+      ],
+      "passedTree": "ae019f5e9b036b9ddb0a791986273de12190b0fe",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "whatsapp-contact-button": {
+      "flowId": "whatsapp-contact-button",
+      "specDigest": "229c5a73dc5e9ed0324dea00bc3cf469121c81e893641947cb805e534818b251",
+      "status": "record-failed",
+      "recordedAt": "2026-12-07T04:24:34.880Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": []
+    }
+  }
+}

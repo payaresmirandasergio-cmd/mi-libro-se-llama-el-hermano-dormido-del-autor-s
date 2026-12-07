@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "videos-y-contacto",
+    "kind": "interactive",
+    "goal": "Abrir la sección de videos y usar los botones de contacto",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Videos",
+      "Press Contacto",
+      "Press Compartir esta página"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pronto habrá videos aquí"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Hablemos"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Enlace copiado"
+      }
+    ]
+  }
+}

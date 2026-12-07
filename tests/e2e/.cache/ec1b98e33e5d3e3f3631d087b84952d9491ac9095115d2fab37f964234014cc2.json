@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-07T03:43:03.694Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Siguiente nivel\"",
+        "target": {
+          "role": "button",
+          "name": "Siguiente nivel"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "juego-completo.e2e.ts::juego-completo",
+      "targetId": "web",
+      "instructionDigest": "3978450a20512950139676b23e832d31773e50f56358b563d51aa5fc5bb909f7",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Siguiente nivel\" after winning level 1; the game advanced to \"Nivel 2\" with counter reset to \"Objetos recogidos: 0 de 3\" and the three objects (Biblia, Ofrenda, Celular) collectible again.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Nivel 2"
+      },
+      {
+        "text": "Objetos recogidos: 0 de 3"
+      },
+      {
+        "role": "button",
+        "name": "Recoger Biblia"
+      },
+      {
+        "role": "button",
+        "name": "Recoger Ofrenda"
+      },
+      {
+        "role": "button",
+        "name": "Recoger Celular"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Nivel 1"
+      },
+      {
+        "text": "Objetos recogidos: 3 de 3"
+      },
+      {
+        "text": "¡Ganaste!"
+      },
+      {
+        "text": "Recogiste todo sin despertarlo. ¡Nivel 1 superado!"
+      },
+      {
+        "role": "button",
+        "name": "Siguiente nivel"
+      },
+      {
+        "role": "button",
+        "name": "Compra mi libro EL HERMANO DORMIDO en Amazon"
+      },
+      {
+        "role": "button",
+        "name": "Biblia ya recogido"
+      },
+      {
+        "role": "button",
+        "name": "Ofrenda ya recogido"
+      }
+    ],
+    "endWaitMs": 10727,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

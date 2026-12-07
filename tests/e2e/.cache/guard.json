@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "flows": {
+    "despertar-por-prisa": {
+      "plan": [
+        "36d8e605fb827ec3",
+        "3af8c0499e0dea55",
+        "75ce5d438d450ab4"
+      ],
+      "last": "passed"
+    },
+    "despertar-por-ruido": {
+      "plan": [
+        "36d8e605fb827ec3",
+        "75ce5d438d450ab4",
+        "ec200b3954639f67"
+      ],
+      "last": "passed"
+    },
+    "portada-y-navegacion": {
+      "plan": [
+        "071b1ac23f613e45",
+        "1617e974e269b541",
+        "2b12bfe5daabbd2d",
+        "3b168eb94ea06089",
+        "3bc605641043cfea",
+        "3bf182549e30ceeb",
+        "3ff5b14188e7ffeb",
+        "448230c732a614aa",
+        "49377b2c3ced83fd",
+        "4dae6fdcac3fae37",
+        "6ebc52940b8274ac",
+        "7fbabe993a97c6bb",
+        "908648498d2495b9",
+        "a1e12b2e54e36b11",
+        "af22047ad5e17a10",
+        "bc178c43bcde7e6b",
+        "c89e96572b9e6738",
+        "d280fd41ae339a02"
+      ],
+      "last": "passed"
+    },
+    "videos-y-contacto": {
+      "plan": [
+        "15ba9029dbbc8924",
+        "1c4b30dad756ee43",
+        "228d37070a706cff",
+        "31d4d8afbd23603b",
+        "4583e9c04c2b410b",
+        "53772810eb961c4d",
+        "7ae20468ecbb18a4",
+        "95109bf6c25923d7",
+        "ac0ae67cf652c752",
+        "d1f858c15ff5c92b",
+        "d5cddea83ab7b1f5",
+        "eb890d4f130d664e",
+        "f4884fef5ded0634"
+      ],
+      "last": "passed"
+    },
+    "whatsapp-contact-button": {
+      "plan": [
+        "1c1144cd995fd8f8",
+        "39ca45f5e1adca01",
+        "690638c0a13a14ba",
+        "b6075ca0e9ae5439"
+      ],
+      "last": "failed"
+    }
+  },
+  "order": [
+    "portada-y-navegacion",
+    "videos-y-contacto",
+    "despertar-por-ruido",
+    "despertar-por-prisa",
+    "whatsapp-contact-button"
+  ]
+}

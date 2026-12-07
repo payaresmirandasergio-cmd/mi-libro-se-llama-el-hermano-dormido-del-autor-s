@@ -1,0 +1,231 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("/assets/fonts/Fraunces.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", serif;
+    --font-body: "Figtree", sans-serif;
+    --font-mono: monospace;
+    --radius: 1rem;
+
+    --background: 0.985 0.006 85;
+    --foreground: 0.24 0.035 48;
+    --card: 0.998 0.003 90;
+    --card-foreground: 0.24 0.035 48;
+    --popover: 0.998 0.003 90;
+    --popover-foreground: 0.24 0.035 48;
+
+    --primary: 0.53 0.145 42;
+    --primary-foreground: 0.99 0.008 85;
+
+    --secondary: 0.955 0.028 82;
+    --secondary-foreground: 0.3 0.05 48;
+    --muted: 0.955 0.022 84;
+    --muted-foreground: 0.46 0.035 52;
+
+    --accent: 0.8 0.135 72;
+    --accent-foreground: 0.26 0.06 55;
+
+    --destructive: 0.53 0.19 27;
+    --destructive-foreground: 0.99 0.008 85;
+
+    --success: 0.62 0.15 148;
+    --success-foreground: 0.99 0.008 85;
+    --warning: 0.8 0.15 72;
+    --warning-foreground: 0.26 0.06 55;
+
+    --sleep: 0.82 0.09 300;
+    --sleep-foreground: 0.3 0.07 300;
+
+    --border: 0.9 0.022 80;
+    --input: 0.9 0.022 80;
+    --ring: 0.53 0.145 42;
+
+    --chart-1: 0.53 0.145 42;
+    --chart-2: 0.8 0.135 72;
+    --chart-3: 0.62 0.15 148;
+    --chart-4: 0.82 0.09 300;
+    --chart-5: 0.7 0.11 20;
+
+    --sidebar: 0.975 0.014 84;
+    --sidebar-foreground: 0.24 0.035 48;
+    --sidebar-primary: 0.53 0.145 42;
+    --sidebar-primary-foreground: 0.99 0.008 85;
+    --sidebar-accent: 0.955 0.028 82;
+    --sidebar-accent-foreground: 0.3 0.05 48;
+    --sidebar-border: 0.9 0.022 80;
+    --sidebar-ring: 0.53 0.145 42;
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      oklch(0.58 0.15 45),
+      oklch(0.5 0.14 32)
+    );
+    --gradient-warm: linear-gradient(
+      180deg,
+      oklch(0.985 0.008 85),
+      oklch(0.96 0.026 82)
+    );
+    --gradient-sleep: linear-gradient(
+      160deg,
+      oklch(0.9 0.05 300),
+      oklch(0.84 0.08 290)
+    );
+    --gradient-win: linear-gradient(
+      135deg,
+      oklch(0.66 0.15 148),
+      oklch(0.58 0.14 158)
+    );
+  }
+
+  .dark {
+    --background: 0.2 0.018 55;
+    --foreground: 0.95 0.012 85;
+    --card: 0.24 0.022 55;
+    --card-foreground: 0.95 0.012 85;
+    --popover: 0.26 0.024 55;
+    --popover-foreground: 0.95 0.012 85;
+
+    --primary: 0.72 0.13 55;
+    --primary-foreground: 0.2 0.018 55;
+
+    --secondary: 0.28 0.026 55;
+    --secondary-foreground: 0.9 0.02 85;
+    --muted: 0.28 0.026 55;
+    --muted-foreground: 0.7 0.024 80;
+
+    --accent: 0.8 0.13 72;
+    --accent-foreground: 0.2 0.018 55;
+
+    --destructive: 0.62 0.18 27;
+    --destructive-foreground: 0.98 0.01 85;
+
+    --success: 0.72 0.15 148;
+    --success-foreground: 0.2 0.018 55;
+    --warning: 0.8 0.14 72;
+    --warning-foreground: 0.2 0.018 55;
+
+    --sleep: 0.5 0.09 300;
+    --sleep-foreground: 0.92 0.04 300;
+
+    --border: 0.34 0.028 55;
+    --input: 0.34 0.028 55;
+    --ring: 0.72 0.13 55;
+
+    --chart-1: 0.72 0.13 55;
+    --chart-2: 0.8 0.13 72;
+    --chart-3: 0.72 0.15 148;
+    --chart-4: 0.5 0.09 300;
+    --chart-5: 0.72 0.12 20;
+
+    --sidebar: 0.24 0.022 55;
+    --sidebar-foreground: 0.95 0.012 85;
+    --sidebar-primary: 0.72 0.13 55;
+    --sidebar-primary-foreground: 0.2 0.018 55;
+    --sidebar-accent: 0.28 0.026 55;
+    --sidebar-accent-foreground: 0.9 0.02 85;
+    --sidebar-border: 0.34 0.028 55;
+    --sidebar-ring: 0.72 0.13 55;
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      oklch(0.74 0.13 55),
+      oklch(0.66 0.14 38)
+    );
+    --gradient-warm: linear-gradient(
+      180deg,
+      oklch(0.2 0.018 55),
+      oklch(0.24 0.024 55)
+    );
+    --gradient-sleep: linear-gradient(
+      160deg,
+      oklch(0.34 0.06 300),
+      oklch(0.28 0.05 290)
+    );
+    --gradient-win: linear-gradient(
+      135deg,
+      oklch(0.6 0.14 148),
+      oklch(0.52 0.13 158)
+    );
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-warm {
+    background-image: var(--gradient-warm);
+  }
+
+  .bg-gradient-sleep {
+    background-image: var(--gradient-sleep);
+  }
+
+  .bg-gradient-win {
+    background-image: var(--gradient-win);
+  }
+
+  .object-halo {
+    box-shadow: 0 0 0 6px oklch(var(--accent) / 0.35), 0 10px 24px -8px
+      oklch(0.4 0.08 45 / 0.35);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .focus-ring {
+    @apply outline-none focus-visible:ring-4 focus-visible:ring-ring/40 focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: translateX(calc(var(--sway, 8px) * -1)) scale(1.02);
+  }
+  50% {
+    transform: translateX(var(--sway, 8px)) scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @keyframes sway {
+    0%,
+    100% {
+      transform: scale(1.02);
+    }
+  }
+}
