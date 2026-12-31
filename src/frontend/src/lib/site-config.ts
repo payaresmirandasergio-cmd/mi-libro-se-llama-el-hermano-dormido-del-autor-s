@@ -9,7 +9,7 @@ export const BOOK = {
   title:  "EL HERMANO DORMIDO",
   author: "Sergio Payares Miranda",
   country: "Colombia",
-  coverImage: "/assets/generated/book-cover.dim_800x1200.png",
+  coverImage: "/assets/generated/Meta_AI_book-cover.dim_800x1200.png",
 } as const;
 
 /** Enlace de compra en Amazon. Vacío = "pronto". */
