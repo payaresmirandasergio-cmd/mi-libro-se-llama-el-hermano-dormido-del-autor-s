@@ -6,7 +6,7 @@
  */
 
 export const BOOK = {
-  title: "¿Qué le digo a un muchacho dormido en la calle?",
+  title:  "EL HERMANO DORMIDO",
   author: "Sergio Payares Miranda",
   country: "Colombia",
   coverImage: "/assets/generated/book-cover.dim_800x1200.png",
